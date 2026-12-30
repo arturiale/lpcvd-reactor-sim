@@ -1,4 +1,4 @@
-### AI usage disclosure
+# AI usage disclosure
 
 ## AI used
 
@@ -8,4 +8,4 @@ google gemini:
 - checked against proposal and rubric to see if there were anything that wasnt in yet or not quite right
 - cross checked with paper to ensure numbers were accurate
 - some functions such as the 0-18 K/m ramp slope tradeoff sweep and the formatting for the 2x2 matplotlib layout
-(all functions and were verified by hand afterwards to ensure accuracy)
+(all functions were verified by running locally afterwards to ensure accuracy)

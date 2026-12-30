@@ -1,6 +1,6 @@
-### lpcvd-reactor-sim
+# lpcvd-reactor-sim
 
-1d reactor simulation of a silane LPCVD reactor furnace based on Setalvad et al. (1989)
+1d reactor simulation of a silane LPCVD reactor furnace based on a paper by Setalvad et al. (1989)
 
 ## purpose
 
@@ -104,14 +104,13 @@ constants and inputs:
 - deptime = 10.0 minutes
 - ptorr = 0.53 torr (ppa = 70.66 Pa, patm = 6.97e-4 atm)
 - vin = 30.0 m/s (calibrated at 0.53 torr, 880 K)
-zonetemp(z, tzones): returns T1, T2, or T3 based on L/3 and 2L/3 cutoffs
-gettemp(z, tzones, slope): picks linear ramp if slope is given, if not call zonetemp()
-rxnrate(fsih4, temp): counts deposition rate of sih4, sih4%, sih4 rate, partial pressure and k1(T)
-balance(z, y, tzones, slope): returns [-r*surfarea] for solve_ivp
-runreactor(tzones, slope=None): solves the differential equation from 0 to L and returns growth rate, thickness, temperature, sih4 %, and variation
-loss3zone(d): Nelder-Mead optimization with zone 1 pinned at 882.3 K, offsets [d1, d2] which adds a big temperature loss outside [300 K, 650 C]
-ramploss(s):  Nelder-Mead optimization with inlet pinned at 882.3 K and slope s[0], same temperature loss 
-
+- zonetemp(z, tzones): returns T1, T2, or T3 based on L/3 and 2L/3 cutoffs
+- gettemp(z, tzones, slope): picks linear ramp if slope is given, if not call zonetemp()
+- rxnrate(fsih4, temp): computes deposition rate, partial pressure, sih4 mol % and k1(T)
+- balance(z, y, tzones, slope): returns [-r*surfarea] for solve_ivp
+- runreactor(tzones, slope=None): solves the differential equation from 0 to L and returns growth rate, thickness, temperature,  sih4 %, and variation 
+- loss3zone(d): Nelder-Mead optimization with zone 1 pinned at 882.3 K, offsets [d1, d2] and checks whether they go outside [300 K, 923.15 K] the temperature limit and if so it returns 1000 so the Nelder-Mead function rejects it
+- ramploss(s):  Nelder-Mead optimization with inlet pinned at 882.3 K and slope s[0], and checks whether they go outside the temperature limit aswell and if so it returns 1000 so the Nelder-Mead function rejects it
 
 ## references
 
