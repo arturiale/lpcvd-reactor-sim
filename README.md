@@ -55,13 +55,13 @@ splitting the temperature zones:
 
 ## installation and usage
 
-enviroment: python 3.x
-required packages: numpy, scipy, matplotlib, (built-in math)
+- enviroment: python 3.x
+- required packages: numpy, scipy, matplotlib, (built-in math)
 
-install packages:
+- install packages:
 pip install numpy scipy matplotlib
 
-run script:
+- run script:
 python main.py
 
 at startup, enter to use default numbers from the paper, or enter custom values
