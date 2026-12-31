@@ -90,7 +90,7 @@ the plot above shows:
 ## architecture
 
 everything is in main.py
-constants and inputs:
+- constants and inputs:
 - R = 8.314 J/(mol*K) (gas constant)
 - csi = 2330 / 0.028085 (~82962 mol/m^3, molar density of solid si)
 - L = 0.625 m (reactor length)
