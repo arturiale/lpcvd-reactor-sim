@@ -115,7 +115,7 @@ everything is in main.py
 ## references
 
 literature: 
-- Setalvad et al. (1989) - Optimization of a Low-Pressure Chemical Vapor Deposition Reactor for the Deposition of Thin Films
+- Setalvad et al. (1989) - Optimization of a Low-Pressure Chemical Vapor Deposition Reactor for the Deposition of Thin Films (https://pubs.acs.org/iecred/article/28/8/1162/1012068/Optimization-of-a-low-pressure-chemical-vapor)
 
 libraries / documentation:
 - NumPy 
